@@ -1,0 +1,24 @@
+{
+ "months": [
+  "2026-11",
+  "2026-10",
+  "2026-09"
+ ],
+ "included": [
+  "pub-jwbvod26_E_51_VIDEO",
+  "pub-jwbvod26_E_52_VIDEO",
+  "pub-jwb-143_1_VIDEO",
+  "pub-jwb-142_1_VIDEO",
+  "pub-jwbvod26_E_50_VIDEO",
+  "pub-jwbvod26_E_48_VIDEO",
+  "pub-jwb-143_E_5_VIDEO",
+  "pub-jwbvod26_E_39_VIDEO",
+  "pub-jwbvod26_E_38_VIDEO",
+  "pub-jwb-142_E_5_VIDEO",
+  "pub-jwbvod26_E_47_VIDEO",
+  "pub-jwbvod26_E_45_VIDEO",
+  "pub-jwbvod26_E_35_VIDEO",
+  "pub-jwbvod26_E_55_VIDEO"
+ ],
+ "addAfter": "2026-11-28"
+}

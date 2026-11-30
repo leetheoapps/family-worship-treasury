@@ -1,0 +1,303 @@
+[
+ {
+  "w": "Shimei",
+  "n": "Shimʹe·i",
+  "r": "SHIM-ee-eye",
+  "s": "nwt",
+  "say": "shimmy eye"
+ },
+ {
+  "w": "Zedekiah",
+  "n": "Zed·e·kiʹah",
+  "r": "zed-uh-KYE-uh",
+  "s": "nwt",
+  "say": "zedd uh kye uh"
+ },
+ {
+  "w": "Mattaniah",
+  "n": "Mat·ta·niʹah",
+  "r": "mat-uh-NYE-uh",
+  "s": "nwt",
+  "say": "matt uh nye uh"
+ },
+ {
+  "w": "Nebuchadnezzar",
+  "n": "Neb·u·chad·nezʹzar",
+  "r": "neb-yoo-kud-NEZ-er",
+  "s": "nwt",
+  "say": "neb you kud nezzer"
+ },
+ {
+  "w": "Malachi",
+  "n": "Malʹa·chi",
+  "r": "MAL-uh-kye",
+  "s": "nwt",
+  "say": "mal uh kye"
+ },
+ {
+  "w": "Levi",
+  "n": "Leʹvi",
+  "r": "LEE-vye",
+  "s": "nwt",
+  "say": "lee vye"
+ },
+ {
+  "w": "Zephaniah",
+  "n": "Zeph·a·niʹah",
+  "r": "zef-uh-NYE-uh",
+  "s": "nwt",
+  "say": "zeff uh nye uh"
+ },
+ {
+  "w": "Haman",
+  "n": "Haʹman",
+  "r": "HAY-mun",
+  "s": "nwt",
+  "say": "hay mun"
+ },
+ {
+  "w": "Zechariah",
+  "n": "Zech·a·riʹah",
+  "r": "zek-uh-RYE-uh",
+  "s": "nwt",
+  "say": "zeck uh rye uh"
+ },
+ {
+  "w": "Zerubbabel",
+  "n": "Ze·rubʹba·bel",
+  "r": "zuh-RUB-uh-bel",
+  "s": "nwt",
+  "say": "zuh rub uh bell"
+ },
+ {
+  "w": "Haggai",
+  "n": "Hagʹgai",
+  "r": "HAG-eye",
+  "s": "nwt",
+  "say": "hag eye"
+ },
+ {
+  "w": "Gilead",
+  "n": "Gilʹe·ad",
+  "r": "GIL-ee-ad",
+  "s": "nwt",
+  "say": "gill ee ad"
+ },
+ {
+  "w": "Gehenna",
+  "n": "Ge·henʹna",
+  "r": "geh-HEN-uh",
+  "s": "nwt",
+  "say": "geh henna"
+ },
+ {
+  "w": "Ecclesiastes",
+  "n": null,
+  "r": "ih-klee-zee-AS-teez",
+  "s": "book",
+  "say": "ih klee zee ass teez"
+ },
+ {
+  "w": "Deuteronomy",
+  "n": null,
+  "r": "doo-ter-AHN-uh-mee",
+  "s": "book",
+  "say": "doo ter ahn uh mee"
+ },
+ {
+  "w": "Leviticus",
+  "n": null,
+  "r": "luh-VIT-ih-kus",
+  "s": "book",
+  "say": "luh vit ih cuss"
+ },
+ {
+  "w": "Thessalonians",
+  "n": null,
+  "r": "thes-uh-LOH-nee-unz",
+  "s": "book",
+  "say": "thess uh low nee unz"
+ },
+ {
+  "w": "Medo-Persia",
+  "n": null,
+  "r": "MEE-doh PUR-zhuh",
+  "s": "place",
+  "say": "mee doe pur zhuh"
+ },
+ {
+  "w": "Medellín",
+  "n": null,
+  "r": "meh-deh-YEEN",
+  "s": "approx",
+  "say": "meh deh yeen"
+ },
+ {
+  "w": "Schwenning",
+  "n": null,
+  "r": "SHWEN-ing",
+  "s": "approx",
+  "say": "shwenning"
+ },
+ {
+  "w": "Chbar Ampov",
+  "n": null,
+  "r": "chuh-BAH AHM-pov",
+  "s": "approx",
+  "say": "chuh bah ahm pov"
+ },
+ {
+  "w": "Svay Rieng",
+  "n": null,
+  "r": "SVY ree-ENG",
+  "s": "approx",
+  "say": "svy ree eng"
+ },
+ {
+  "w": "Ratanakiri",
+  "n": null,
+  "r": "rah-tah-nah-KEE-ree",
+  "s": "approx",
+  "say": "rah tah nah kee ree"
+ },
+ {
+  "w": "Satlauers",
+  "n": null,
+  "r": "ZAHT-low-erz",
+  "s": "approx",
+  "say": "zaht low erz"
+ },
+ {
+  "w": "Hye-in",
+  "n": null,
+  "r": "HYEH-een",
+  "s": "approx",
+  "say": "hyeh een"
+ },
+ {
+  "w": "Bourscheid",
+  "n": null,
+  "r": "BOOR-shide",
+  "s": "approx",
+  "say": "boor shide"
+ },
+ {
+  "w": "Vianden",
+  "n": null,
+  "r": "vee-AHN-den",
+  "s": "approx",
+  "say": "vee ahn den"
+ },
+ {
+  "w": "Reuter",
+  "n": null,
+  "r": "ROY-ter",
+  "s": "approx",
+  "say": "roy ter"
+ },
+ {
+  "w": "Fonck",
+  "n": null,
+  "r": "FONK",
+  "s": "approx",
+  "say": "fonk"
+ },
+ {
+  "w": "Bruch",
+  "n": null,
+  "r": "BROOKH (ch as in Bach)",
+  "s": "approx",
+  "say": "brook"
+ },
+ {
+  "w": "Buchenwald",
+  "n": null,
+  "r": "BOO-khen-vahlt",
+  "s": "approx",
+  "say": "boo ken vahlt"
+ },
+ {
+  "w": "Auschwitz",
+  "n": null,
+  "r": "OWSH-vits",
+  "s": "approx",
+  "say": "owsh vits"
+ },
+ {
+  "w": "Allemand",
+  "n": null,
+  "r": "ahl-MAHN",
+  "s": "approx",
+  "say": "ahl mahn"
+ },
+ {
+  "w": "Fleegle",
+  "n": null,
+  "r": "FLEE-gul",
+  "s": "approx",
+  "say": "flee gul"
+ },
+ {
+  "w": "Eliphaz",
+  "n": "Elʹi·phaz",
+  "r": "EL-ih-faz",
+  "s": "nwt",
+  "say": "ell ih faz"
+ },
+ {
+  "w": "Bildad",
+  "n": "Bilʹdad",
+  "r": "BIL-dad",
+  "s": "nwt",
+  "say": "bill dad"
+ },
+ {
+  "w": "Zophar",
+  "n": "Zoʹphar",
+  "r": "ZOH-far",
+  "s": "nwt",
+  "say": "zoe far"
+ },
+ {
+  "w": "Habakkuk",
+  "n": "Ha·bakʹkuk",
+  "r": "huh-BAK-uk",
+  "s": "nwt",
+  "say": "huh back uck"
+ },
+ {
+  "w": "Ezekiel",
+  "n": null,
+  "r": "ih-ZEE-kee-ul",
+  "s": "book",
+  "say": "ih zee key ul"
+ },
+ {
+  "w": "Dellinger",
+  "n": null,
+  "r": "DEL-in-jer",
+  "s": "approx",
+  "say": "dell in jer"
+ },
+ {
+  "w": "Reinmueller",
+  "n": null,
+  "r": "RINE-myoo-ler",
+  "s": "approx",
+  "say": "rine myoo ler"
+ },
+ {
+  "w": "Katerina",
+  "n": null,
+  "r": "kat-uh-REE-nuh",
+  "s": "approx",
+  "say": "cat uh ree nuh"
+ },
+ {
+  "w": "Yua",
+  "n": null,
+  "r": "YOO-ah",
+  "s": "approx",
+  "say": "you ah"
+ }
+]

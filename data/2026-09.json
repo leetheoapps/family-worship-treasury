@@ -1,0 +1,139 @@
+{
+ "id": "2026-09",
+ "label": "September 2026",
+ "title": "Morning worship",
+ "blurb": "Morning worship programs released in September. The September broadcast isn't in the app.",
+ "hero": "sunrise",
+ "heroC": "#e5989b",
+ "segs": [],
+ "mw": [
+  [
+   "path",
+   "September 25"
+  ],
+  [
+   "sheep",
+   "September 25"
+  ]
+ ],
+ "seg": {
+  "path": {
+   "c": "#ffb703",
+   "kind": "Morning Worship · Jody Jedele",
+   "title": "The Path of the Righteous Grows Brighter and Brighter",
+   "art": "sunrise",
+   "act": "order",
+   "actName": "The path grows brighter",
+   "ref": "Proverbs 4:18",
+   "text": "But the path of the righteous is like the bright morning light That grows brighter and brighter until full daylight.",
+   "pts": [
+    "Jehovah is the Source of the light. “He has revealed his confidential matter to his servants the prophets” (Amos 3:7), so we don't need to worry when we don't yet understand something.",
+    "Jehovah makes the light brighter when it is needed. Jeremiah's prophecy of 70 years was written decades earlier, but Daniel discerned its meaning just before the exiles returned (Daniel 9:2).",
+    "Early issues of The Watchtower pointed to 1914. When the brothers' other expectations weren't met, Jehovah adjusted their understanding, and they preached with more earnestness.",
+    "An adjustment in understanding is a reason to smile. It shows the path is getting brighter.",
+    "Spiritual growth is gradual, like grain that grows “first the stalk, then the head” (Mark 4:28). Jehovah sets a pace each person can handle, and we can imitate him when we conduct Bible studies."
+   ],
+   "talk": [
+    "Which adjustment in understanding have we appreciated most?",
+    "How could we adjust the pace of a Bible study to fit the student?"
+   ],
+   "how": "Take turns tapping the next step as the light grew brighter. A right answer earns a point; a wrong one passes the turn.",
+   "events": [
+    "Jerusalem is devastated, and Jeremiah's prophecy of 70 years is recorded",
+    "Jeremiah's writing is completed, by 580 B.C.E.",
+    "Daniel discerns from the books that the 70 years are nearly over",
+    "The exiles return to their homeland in 537 B.C.E.",
+    "Early issues of The Watchtower point to 1914",
+    "Jesus is installed as King in 1914",
+    "The brothers adjust their expectations and preach with more earnestness",
+    "Today some nine million serve Jehovah around the globe"
+   ],
+   "then": {
+    "q": "According to Proverbs 4:18, how does the path of the righteous grow brighter?",
+    "a": [
+     "Gradually, like the morning light until full daylight",
+     "All at once, like a flash of lightning",
+     "Only when we work out the dates ourselves"
+    ]
+   }
+  },
+  "sheep": {
+   "c": "#43aa8b",
+   "kind": "Morning Worship · Joel Dellinger",
+   "title": "Love Jehovah's Lost Sheep",
+   "art": "hands",
+   "act": "doors",
+   "actName": "Search for the lost sheep",
+   "ref": "James 5:20",
+   "text": "know that whoever turns a sinner back from the error of his way will save him from death and will cover a multitude of sins.",
+   "pts": [
+    "On a flight home from a convention, a woman handed a note to Brother Dellinger's wife. Her mother had been reinstated after almost 30 years away, and they both cried at the final song.",
+    "In the past five service years, over 600,000 brothers and sisters who had been inactive have been reactivated.",
+    "Jehovah promises: “The lost one I will search for, the stray I will bring back” (Ezekiel 34:16). Like the shepherd who leaves the 99, he rejoices when one returns (Matthew 18:12-14).",
+    "We can help search. An elder in Spain has helped more than 40 return to Jehovah by asking the publishers whom they remembered.",
+    "Patience, empathy and love help lost sheep heal. To Jehovah, a lost sheep is not a lost cause."
+   ],
+   "talk": [
+    "Does someone come to mind who has drifted away? How could we reach out to them?",
+    "What would we want to hear if we were the one returning?"
+   ],
+   "how": "Take turns choosing a door. Answer its question to open it.",
+   "qs": [
+    {
+     "q": "Why had the woman on the plane come to the convention?",
+     "a": [
+      "To accompany her mother, who had been reinstated after almost 30 years",
+      "To give a part on the program",
+      "To visit Bethel"
+     ],
+     "g": "A mother back home"
+    },
+    {
+     "q": "How many inactive ones have been reactivated in the past five service years?",
+     "a": [
+      "Over 600,000",
+      "About 6,000",
+      "About 60,000"
+     ],
+     "g": "Hundreds of thousands return"
+    },
+    {
+     "q": "In Jesus' illustration, what does the shepherd do when one of his 100 sheep strays?",
+     "a": [
+      "Leaves the 99 and searches for the one",
+      "Waits for it to come back on its own",
+      "Counts the 99 and moves on"
+     ],
+     "g": "Joy over one sheep"
+    },
+    {
+     "q": "How did the elder in Spain begin searching for inactive ones?",
+     "a": [
+      "He asked the brothers and sisters whom they remembered",
+      "He looked through old records only",
+      "He waited for them to call"
+     ],
+     "g": "Over 40 returned"
+    },
+    {
+     "q": "What did one inactive sister say she needed?",
+     "a": [
+      "A listening ear, a shoulder to cry on and a helping hand",
+      "A new congregation",
+      "More time alone"
+     ],
+     "g": "Empathy that heals"
+    },
+    {
+     "q": "What moved Pablo to return after 30 years?",
+     "a": [
+      "An elderly sister spoke to him lovingly outside his home",
+      "A letter from the branch",
+      "A talk he heard on video"
+     ],
+     "g": "Love that draws back"
+    }
+   ]
+  }
+ }
+}
