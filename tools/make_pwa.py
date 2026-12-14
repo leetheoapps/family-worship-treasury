@@ -29,6 +29,10 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(
 i=h.rindex('</body>');h=h[:i]+TAIL+h[i:]
 if os.path.isdir('pwa/data'): shutil.rmtree('pwa/data')
 os.makedirs('pwa',exist_ok=True); shutil.copytree('data','pwa/data')
+# Safety check: home-screen settings must sit inside <head>, or Safari makes a plain bookmark instead of an app.
+_e=re.search(r'</head\s*>',h,re.I)
+for _k in ('apple-mobile-web-app-capable','rel="manifest"','apple-touch-icon'):
+    assert _e and 0<=h.find(_k)<_e.start(), 'STOP: '+_k+' is missing or outside <head>; Safari will not install this as an app'
 open('pwa/index.html','w',encoding='utf-8').write(h)
 files=sorted('./'+os.path.relpath(f,'pwa') for f in glob.glob('pwa/data/*.json'))
 ver=hashlib.sha1((h+''.join(open('pwa/'+f[2:]).read() for f in files)).encode()).hexdigest()[:10]
