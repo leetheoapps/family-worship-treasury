@@ -1,0 +1,407 @@
+{
+ "id": "2026-12",
+ "label": "December 2026",
+ "title": "JW Broadcasting",
+ "blurb": "Highlights from the 160th Gilead graduation show how keeping our balance, seeking advice and taking an interest in others help us serve Jehovah with godly devotion.",
+ "hero": "scale",
+ "segs": [
+  "balance-2612",
+  "story-2612",
+  "africa-2612",
+  "gems-2612",
+  "worried-2612",
+  "caledonia-2612"
+ ],
+ "mw": [],
+ "seg": {
+  "balance-2612": {
+   "c": "#2f6fd6",
+   "kind": "Opening talk · JW Broadcasting",
+   "title": "Keep Your Balance",
+   "art": "scale",
+   "act": "match",
+   "actName": "Balance pairs",
+   "ref": "Genesis 6:6",
+   "text": "Jehovah regretted that he had made men on the earth, and his heart was saddened.",
+   "pts": [
+    "Our spiritual routine is like the many systems in the body that work together to keep us steady on our feet. If we notice that we are beginning to wobble, we can see whether we have slowed down in one spiritual activity and adjust before we fall.",
+    "Being balanced spiritually means that no single influence gets out of proportion. We give each responsibility the time and attention it deserves, use good judgment and avoid going to extremes.",
+    "Jehovah is the perfect example of balance. The rebellion in Eden hurt him deeply; the footnote on Genesis 6:6 reads “He felt hurt at his heart.” Yet he did not seek immediate vengeance. Instead, he gave the promise recorded at Genesis 3:15, at great cost to himself.",
+    "When Moses kept asking Jehovah to send someone else, Jehovah's anger blazed against him (Exodus 4:14). Even so, Jehovah did not take away the assignment. He continued to trust Moses and gave him help through Aaron.",
+    "Sister Laura French was falsely accused and dismissed from Bethel in the 1920's. She did not slow down spiritually or complain; she became a zealous pioneer and was later invited back to Bethel. Like her, we keep our balance by focusing on what is most important, Jehovah's will."
+   ],
+   "talk": [
+    "When things do not go our way, which spiritual activity are we most likely to slow down in first?",
+    "What does the way Jehovah kept trusting Moses teach us about how to treat one another after we have been upset?"
+   ],
+   "how": "Take turns turning over two cards. Match each scripture or example with its lesson. A match earns a point and another turn.",
+   "pairs": [
+    [
+     "Genesis 6:6",
+     "“His heart was saddened”",
+     "The footnote reads “He felt hurt at his heart.” Jehovah has real feelings, yet he always keeps them in balance."
+    ],
+    [
+     "Genesis 3:15",
+     "A promise instead of immediate vengeance",
+     "Jehovah balanced the hurt he felt with his love for mankind and his purpose."
+    ],
+    [
+     "Exodus 4:14",
+     "“Jehovah's anger blazed against Moses”",
+     "Even so, Jehovah did not take away the assignment. He kept trusting Moses and gave him help."
+    ],
+    [
+     "Sister Laura French",
+     "Falsely accused, yet she kept serving zealously",
+     "She did not slow down or complain. She became a pioneer and was later invited back to Bethel."
+    ],
+    [
+     "Micah 6:8",
+     "“Walk in modesty with your God”",
+     "When we know our weaknesses and limitations, we can work on them and remain balanced."
+    ],
+    [
+     "1 Thessalonians 1:3",
+     "“Your faithful work, your loving labor, and your endurance”",
+     "The program closed with this thought for the graduates as they leave for their assignments."
+    ]
+   ]
+  },
+  "story-2612": {
+   "c": "#c2477a",
+   "kind": "The Inside Story · JW Broadcasting",
+   "title": "Someone Took an Interest",
+   "art": "hands",
+   "act": "doors",
+   "actName": "Open the doors",
+   "ref": "Proverbs 25:11",
+   "text": "Like apples of gold in silver carvings Is a word spoken at the right time.",
+   "pts": [
+    "In The Inside Story, Brother Richard Chilton interviewed six of the 56 students of the 160th class of Gilead. In each life story, someone took an active interest in their spiritual growth, and each one responded well to that encouragement.",
+    "Bienvenu's parents left Bethel when they were expecting their first child and took up the circuit work. They often told their two sons, “We left two seats at Bethel for you boys.” Today Bienvenu serves at Bethel, and his brother serves as a special pioneer.",
+    "When Ishani felt discouraged and handed in a letter of departure, her overseer kept the letter and talked with her each day for a whole week. He proved to be “a hiding place from the wind” (Isaiah 32:2), and the following Monday she asked for her letter back.",
+    "When Sphumelele was about six, he told a Branch Committee member that he would love to serve at Bethel. That brother phoned him every year for 12 to 13 years to keep the goal alive, even when Sphumelele's goals changed, and in time they served at Bethel together.",
+    "Yolanda heard her grandmother praying in the early hours of the morning and wanted that same close relationship with Jehovah. Michal and Cris were trained by caring elders and moved to serve where the need was greater before coming to Bethel."
+   ],
+   "talk": [
+    "Who took an interest in each of us as we were growing spiritually? How could we thank them?",
+    "Whom could our family encourage this week with “a word spoken at the right time”?"
+   ],
+   "how": "Take turns choosing a door. Answer its question to open it and find the blessing behind it.",
+   "qs": [
+    {
+     "q": "What did Bienvenu's parents often tell their two sons?",
+     "a": [
+      "“We left two seats at Bethel for you boys”",
+      "“One day you will serve in another country”",
+      "“You must go to Gilead someday”"
+     ],
+     "g": "Two sons in full-time service"
+    },
+    {
+     "q": "What did Ishani's overseer do after she handed in her letter of departure?",
+     "a": [
+      "He talked with her for about an hour each day for a week",
+      "He accepted the letter right away",
+      "He sent it on to the Branch Committee"
+     ],
+     "g": "A hiding place from the wind"
+    },
+    {
+     "q": "For how long did a Branch Committee member keep phoning Sphumelele about his goal of Bethel service?",
+     "a": [
+      "12 to 13 years",
+      "One year",
+      "Three years"
+     ],
+     "g": "A goal kept alive"
+    },
+    {
+     "q": "What helped Yolanda want a close relationship with Jehovah?",
+     "a": [
+      "Hearing her grandmother's prayers early in the morning",
+      "Reading a book about Bethel",
+      "Watching a convention program"
+     ],
+     "g": "A grandmother's example of faith"
+    },
+    {
+     "q": "Where did Michal move at 19 to serve where the need was greater?",
+     "a": [
+      "Great Britain, to support a Czechoslovak group",
+      "Spain",
+      "Slovakia"
+     ],
+     "g": "A group that became like family"
+    },
+    {
+     "q": "Where did Cris move at 22 to serve where the need was great?",
+     "a": [
+      "Liquiñe, a small town in the south of Chile",
+      "Santiago, the capital",
+      "An island in the South Pacific"
+     ],
+     "g": "A group of 5 that grew to about 40"
+    }
+   ]
+  },
+  "africa-2612": {
+   "c": "#d98a2b",
+   "kind": "Behind the scenes · JW Broadcasting",
+   "title": "Spiritual Food for a Vast Field",
+   "art": "bible",
+   "act": "buzz",
+   "actName": "Buzzer round",
+   "ref": "Matthew 24:45",
+   "text": "“Who really is the faithful and discreet slave whom his master appointed over his domestics, to give them their food at the proper time?",
+   "pts": [
+    "In Africa, more than two million Jehovah's Witnesses in over 50 countries conduct close to four million Bible studies every month. Getting spiritual food to all of them is a large work.",
+    "The South Africa branch has been printing on the continent for over 100 years. In one month, it ships over 500 tons of literature in more than 150 languages, and even so, there is always more need than there is literature.",
+    "Delivering the literature is an adventure. In the Congo, the brothers pack the books in woven raffia bags that travel by truck, by bicycle and even on someone's shoulders. In many families only the father has a smartphone, so each child needs a printed copy to read along at family worship.",
+    "The Regional Broadcasting Department, where Sphumelele serves, helps so that every brother and sister can see and hear the programs in their own language. Trained brothers travel to teach local volunteers, and the program sound is sent over the Internet to translators across the continent.",
+    "In Chile, where the branch territory stretches some 3,000 miles, more than a third of the people live in and around Santiago. In November and December 2026, the branch is holding a historic preaching campaign right in the capital."
+   ],
+   "talk": [
+    "How does knowing what it takes to print and deliver our literature affect the way we care for our own copies?",
+    "How could we remember the friends in Africa and the campaign in Santiago in our prayers this week?"
+   ],
+   "how": "Read the question aloud. First to hit their buzzer answers. A wrong answer gives the other player a chance.",
+   "qs": [
+    {
+     "q": "About how many Bible studies are conducted in Africa every month?",
+     "a": [
+      "Close to four million",
+      "About forty thousand",
+      "About one million"
+     ]
+    },
+    {
+     "q": "How much literature does the South Africa branch ship in one month?",
+     "a": [
+      "Over 500 tons",
+      "About 5 tons",
+      "Over 5,000 tons"
+     ]
+    },
+    {
+     "q": "In how many languages does the South Africa branch ship literature?",
+     "a": [
+      "More than 150",
+      "About 20",
+      "Exactly 50"
+     ]
+    },
+    {
+     "q": "How do the brothers pack books for the Congo?",
+     "a": [
+      "In woven raffia bags that are sewn shut",
+      "In metal crates",
+      "In plastic boxes"
+     ]
+    },
+    {
+     "q": "Why do many families in Africa still need printed copies?",
+     "a": [
+      "Often only the father has a smartphone, so the children can't all read along on one screen",
+      "Digital publications are not available in their languages",
+      "Printed copies are faster to deliver"
+     ]
+    },
+    {
+     "q": "What does the Regional Broadcasting Department help care for?",
+     "a": [
+      "Screens, sound and the translation of programs",
+      "The printing presses",
+      "Kingdom Hall construction"
+     ]
+    },
+    {
+     "q": "How are programs translated across Africa today?",
+     "a": [
+      "The sound is sent over the Internet to translators, then sent back",
+      "Translators travel to every convention",
+      "Programs are shown only in English"
+     ]
+    },
+    {
+     "q": "Where is the Chile branch holding a historic preaching campaign?",
+     "a": [
+      "In Santiago, the capital",
+      "In Liquiñe",
+      "In Antarctica"
+     ]
+    }
+   ]
+  },
+  "gems-2612": {
+   "c": "#2aa889",
+   "kind": "Gilead highlights · JW Broadcasting",
+   "title": "What the Graduates Will Take With Them",
+   "art": "scroll",
+   "act": "reflect",
+   "actName": "Encouragement cards",
+   "ref": "Ecclesiastes 12:11",
+   "text": "The words of the wise are like oxgoads, and their collected sayings are like firmly embedded nails; they have been given from one shepherd.",
+   "pts": [
+    "Michal likened Jehovah's wisdom to “firmly embedded nails.” Just as extra nails steady a wobbly chair, Jehovah's Word keeps us from toppling over when life becomes unstable because of unexpected changes or challenges.",
+    "Bienvenu noted that an Israelite was to lay his hand on the head of his offering (Leviticus 1:4). That gave him time to think about Jehovah, and it reminds us that no matter how busy we are, Jehovah wants us to pause and meditate so that our service is more meaningful.",
+    "Yolanda was moved by the angel Gabriel, who served Jehovah faithfully in the time of the Hebrew Scriptures and was still serving loyally in the Christian Greek Scriptures.",
+    "Ishani said that true joy rests on three things Satan cannot touch: Jehovah's approval, knowing the truth and the Kingdom hope. Cris wants to keep his focus on appreciation, humility and right motives.",
+    "Sphumelele wants to imitate Jesus, who saw potential in Matthew, by looking for those who may be overlooked and showing them what more they can do for Jehovah."
+   ],
+   "talk": [
+    "Which of these lessons from the graduates does our family most need right now?"
+   ],
+   "how": "Take turns drawing a card and answering it aloud. When you've both talked it over, draw the next one.",
+   "prompts": [
+    "Ecclesiastes 12:11 compares wise sayings to “firmly embedded nails.” Which scripture keeps you steady when life feels wobbly?",
+    "When could our family pause to meditate on Jehovah, the way an Israelite laid his hand on his offering?",
+    "The angel Gabriel stayed loyal to Jehovah over many centuries. What helps you stay loyal when you feel tired?",
+    "Ishani named three things Satan cannot touch: Jehovah's approval, knowing the truth and the Kingdom hope. Which one brings you the most joy today?",
+    "Is there someone in our congregation who may feel overlooked? How could we encourage him or her?",
+    "The class letter quoted Psalm 126:3: “Jehovah has done great things for us, And we are overjoyed.” Name one great thing Jehovah has done for our family."
+   ]
+  },
+  "worried-2612": {
+   "c": "#7a55d4",
+   "kind": "Principal talk · Geoffrey Jackson",
+   "title": "Should You Be Worried?",
+   "art": "anchor",
+   "act": "sort",
+   "actName": "Worry or concern?",
+   "ref": "2 Corinthians 11:28",
+   "text": "Besides those things of an external kind, there is what rushes in on me from day to day: the anxiety for all the congregations.",
+   "pts": [
+    "Brother Geoffrey Jackson of the Governing Body explained that not all worry is wrong. When Jesus told us to stop being anxious, he meant undue worry, the kind that paralyzes us and distracts us from serving Jehovah. For that, we trust in Jehovah and take problems one day at a time (Matthew 6:34).",
+    "Paul spoke of “the anxiety for all the congregations.” That kind of concern is healthy, because it moves us to prepare properly and to ask Jehovah for help. Having no concern at all could be a sign of carelessness or overconfidence.",
+    "About 36 C.E., Paul traveled to Jerusalem to visit Cephas and James (Galatians 1:18, 19). He was not overconfident; he went to seek advice. In the same way, we can ask older brothers and sisters about the history of the work and the thinking behind decisions, rather than waiting for them to come to us.",
+    "In 49 C.E., Paul went up to Jerusalem “to make sure that I was not running or had not run in vain” (Galatians 2:2). He was modest, yet he presented the facts respectfully. Modesty does not mean staying silent when we should speak up.",
+    "So should we be worried? Yes, with the right kind of concern, because it keeps us humble and keeps us asking Jehovah for help, and that is the key to success."
+   ],
+   "talk": [
+    "Whom could each of us ask about how Jehovah has helped them over the years?",
+    "When is it hard for us to speak up respectfully, and how can Paul's example help?"
+   ],
+   "how": "Take turns. Read the card aloud and decide: is it undue worry, or the healthy concern that moves us to act?",
+   "bins": [
+    "Undue worry",
+    "Healthy concern"
+   ],
+   "items": [
+    [
+     "Being so anxious about the next day that you lose your joy today",
+     0
+    ],
+    [
+     "Letting worries distract you from prayer and the meetings",
+     0
+    ],
+    [
+     "Feeling too paralyzed to try a new assignment at all",
+     0
+    ],
+    [
+     "Worrying so much that you stop serving Jehovah as you used to",
+     0
+    ],
+    [
+     "Preparing well for a part because you want to please Jehovah",
+     1
+    ],
+    [
+     "Seeking advice from an experienced brother or sister",
+     1
+    ],
+    [
+     "Parents caring about their children's spiritual welfare",
+     1
+    ],
+    [
+     "Asking Jehovah for help before a new assignment",
+     1
+    ],
+    [
+     "Like Paul, being concerned for the brothers and sisters in the congregation",
+     1
+    ]
+   ]
+  },
+  "caledonia-2612": {
+   "c": "#1fa3c9",
+   "kind": "Postcard · JW Broadcasting",
+   "title": "Postcard From New Caledonia",
+   "art": "mountain",
+   "act": "guess",
+   "actName": "Closest guess",
+   "ref": "Psalm 97:1",
+   "text": "Jehovah has become King! Let the earth be joyful. Let the many islands rejoice.",
+   "pts": [
+    "New Caledonia is an archipelago in the South Pacific. A central mountain range shapes the main island, Grande Terre, and the territory has over 3,400 plant species, most of which are found nowhere else on earth.",
+    "The good news reached New Caledonia in the 1930's. In 1954, after Gilead missionaries were denied entry, John and Ellen Hubler came from Australia. They were advised to bring only their Bibles, yet they began sharing their faith.",
+    "In 1959, the families from abroad were forced to leave, and soon our publications were banned. Young local brothers continued to spearhead the work, and a circuit assembly was even held in a brother's garage. Official registration came on September 19, 1975.",
+    "Today more than 2,700 active publishers show the same spirit of determination and love. During the political unrest of 2024, when roads were closed, some traveled by boat to attend the convention, and in the Mont Dore Congregation older ones line up to give a warm welcome."
+   ],
+   "talk": [
+    "What do the young local brothers in New Caledonia teach us about keeping the work going in difficult times?",
+    "How could we give a warm welcome at our Kingdom Hall, like the older ones in the Mont Dore Congregation?"
+   ],
+   "how": "One player sets a guess and locks it in, then the other. Closest to the answer wins the point.",
+   "rounds": [
+    {
+     "q": "How many plant species grow in New Caledonia?",
+     "min": 0,
+     "max": 10000,
+     "a": 3400,
+     "u": "species",
+     "step": 100,
+     "pre": "Over "
+    },
+    {
+     "q": "In what year did John and Ellen Hubler arrive from Australia?",
+     "min": 1900,
+     "max": 2000,
+     "a": 1954,
+     "u": ""
+    },
+    {
+     "q": "How many children did the James family bring with them in 1956?",
+     "min": 0,
+     "max": 10,
+     "a": 3,
+     "u": "children"
+    },
+    {
+     "q": "In what year were the families from abroad forced to leave?",
+     "min": 1900,
+     "max": 2000,
+     "a": 1959,
+     "u": ""
+    },
+    {
+     "q": "In what year did the brothers receive official registration?",
+     "min": 1940,
+     "max": 2020,
+     "a": 1975,
+     "u": ""
+    },
+    {
+     "q": "How many active publishers are there today?",
+     "min": 0,
+     "max": 10000,
+     "a": 2700,
+     "u": "publishers",
+     "step": 100,
+     "pre": "More than "
+    },
+    {
+     "q": "In what year did some publishers travel by boat to reach the convention?",
+     "min": 1990,
+     "max": 2026,
+     "a": 2024,
+     "u": ""
+    }
+   ]
+  }
+ }
+}

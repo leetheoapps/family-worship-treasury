@@ -1,5 +1,6 @@
 {
  "months": [
+  "2026-12",
   "2026-11",
   "2026-10",
   "2026-09"
@@ -18,7 +19,8 @@
   "pub-jwbvod26_E_47_VIDEO",
   "pub-jwbvod26_E_45_VIDEO",
   "pub-jwbvod26_E_35_VIDEO",
-  "pub-jwbvod26_E_55_VIDEO"
+  "pub-jwbvod26_E_55_VIDEO",
+  "pub-jwb-144_E_1_VIDEO"
  ],
- "addAfter": "2026-11-28"
+ "addAfter": "2026-12-07"
 }

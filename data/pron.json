@@ -299,5 +299,117 @@
   "r": "YOO-ah",
   "s": "approx",
   "say": "you ah"
+ },
+ {
+  "w": "Cephas",
+  "n": "Ceʹphas",
+  "r": "SEE-fus",
+  "s": "nwt",
+  "say": "see fuss"
+ },
+ {
+  "w": "Micah",
+  "n": "Miʹcah",
+  "r": "MY-kuh",
+  "s": "nwt",
+  "say": "my kuh"
+ },
+ {
+  "w": "Gabriel",
+  "n": "Gaʹbri·el",
+  "r": "GAY-bree-el",
+  "s": "nwt",
+  "say": "gay bree ell"
+ },
+ {
+  "w": "Corinthians",
+  "n": null,
+  "r": "kuh-RIN-thee-unz",
+  "s": "book",
+  "say": "kuh rin thee unz"
+ },
+ {
+  "w": "Galatians",
+  "n": null,
+  "r": "guh-LAY-shunz",
+  "s": "book",
+  "say": "guh lay shunz"
+ },
+ {
+  "w": "Bienvenu",
+  "n": null,
+  "r": "byan-vuh-NOO",
+  "s": "approx",
+  "say": "bee an vuh noo"
+ },
+ {
+  "w": "Ishani",
+  "n": null,
+  "r": "ih-SHAH-nee",
+  "s": "approx",
+  "say": "ih shah nee"
+ },
+ {
+  "w": "Sphumelele",
+  "n": null,
+  "r": "spoo-meh-LEH-leh",
+  "s": "approx",
+  "say": "spoo meh leh leh"
+ },
+ {
+  "w": "Nxumalo",
+  "n": null,
+  "r": "nkoo-MAH-loh",
+  "s": "approx",
+  "say": "n koo mah low"
+ },
+ {
+  "w": "Michal",
+  "n": null,
+  "r": "MEE-khal",
+  "s": "approx",
+  "say": "mee hall"
+ },
+ {
+  "w": "Liquiñe",
+  "n": null,
+  "r": "lee-KEE-nyeh",
+  "s": "place",
+  "say": "lee kee nyeh"
+ },
+ {
+  "w": "Santiago",
+  "n": null,
+  "r": "san-tee-AH-goh",
+  "s": "place",
+  "say": "san tee ah go"
+ },
+ {
+  "w": "Caledonia",
+  "n": null,
+  "r": "kal-uh-DOH-nee-uh",
+  "s": "place",
+  "say": "kal uh doe nee uh"
+ },
+ {
+  "w": "Grande Terre",
+  "n": null,
+  "r": "grahnd TAIR",
+  "s": "place",
+  "say": "grond tair"
+ },
+ {
+  "w": "Mont Dore",
+  "n": null,
+  "r": "mohn DOR",
+  "s": "place",
+  "say": "moan dor"
+ },
+ {
+  "w": "Hubler",
+  "n": null,
+  "r": "HUB-ler",
+  "s": "approx",
+  "say": "hub ler"
  }
 ]
