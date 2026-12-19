@@ -12,7 +12,16 @@
   "worried-2612",
   "caledonia-2612"
  ],
- "mw": [],
+ "mw": [
+  [
+   "train-2612",
+   "December 18"
+  ],
+  [
+   "duped-2612",
+   "December 18"
+  ]
+ ],
  "seg": {
   "balance-2612": {
    "c": "#2f6fd6",
@@ -400,6 +409,134 @@
      "max": 2026,
      "a": 2024,
      "u": ""
+    }
+   ]
+  },
+  "train-2612": {
+   "c": "#c0603a",
+   "kind": "Morning Worship · Nicholas Ahladis",
+   "title": "Keys to Effective Training",
+   "art": "hands",
+   "act": "order",
+   "actName": "Timothy's training",
+   "ref": "2 Timothy 2:24",
+   "text": "For a slave of the Lord does not need to fight, but needs to be gentle toward all, qualified to teach, showing restraint when wronged.",
+   "pts": [
+    "The apostle Paul's training of Timothy is a beautiful model for all who train others, whether in the ministry or in other theocratic assignments. Brother Ahladis drew out four principles from it: teach by example, tailor the training to the person, keep giving support, and show trust by delegating responsibility.",
+    "When Paul met Timothy in Lystra, he did not simply hand him a list of instructions. Instead, “Paul expressed the desire for Timothy to accompany him” (Acts 16:3). Timothy learned by watching Paul in action, and Paul also taught him the principles behind what he did. When those we train see how we handle problems, and even how we handle our own mistakes, those lessons sink deeply into the heart.",
+    "Paul did not use a one-size-fits-all approach. Timothy seems to have been shy and timid, so Paul told him, “Never let anyone look down on your youth,” and reminded him that “God did not give us a spirit of cowardice” (1 Timothy 4:12; 2 Timothy 1:7). Rather than criticizing him, Paul strengthened his confidence and urged him to “stir up like a fire the gift of God” that was in him (2 Timothy 1:6). Some today need their strengths pointed out to them, while others need help to work on their weaknesses.",
+    "Paul's letters show that his training continued even when the two of them were apart; one reference work says that the letters “function as coaching correspondence.” Today we can stay in touch by e-mail, video calls and messages. It can greatly discourage someone to receive a great deal of attention at first and then to feel forgotten, and Paul never let that happen to Timothy.",
+    "Although Timothy was like a son to him, Paul did not cling to him possessively. He left Timothy and Silas in northern Greece while he went on alone to Athens, and later he sent Timothy to Corinth as “my beloved and faithful child in the Lord” (1 Corinthians 4:17). As we “entrust to faithful men” what we have learned, we become part of a chain of training that will continue right into Jehovah's new world (2 Timothy 2:2)."
+   ],
+   "talk": [
+    "Whom could each of us help to grow by inviting them to work alongside us in the ministry?",
+    "When someone we have helped moves to a new assignment or congregation, how can we stay in touch and keep encouraging them?"
+   ],
+   "how": "Take turns tapping the next step in Timothy's training. The right one earns a point; a wrong one passes the turn.",
+   "events": [
+    "Paul meets Timothy in Lystra and wants him to come along (Acts 16:3)",
+    "Timothy travels with Paul and learns by watching him in action",
+    "Paul leaves Timothy and Silas in northern Greece and goes on alone to Athens",
+    "Paul sends Timothy to Corinth to remind the brothers of his methods (1 Corinthians 4:17)",
+    "Paul's letters keep strengthening Timothy: “Never let anyone look down on your youth”",
+    "Paul urges Timothy to entrust what he has learned to faithful men (2 Timothy 2:2)"
+   ],
+   "then": {
+    "q": "Why did Paul leave Timothy and Silas behind while he went on to Athens alone?",
+    "a": [
+     "He trusted them, and they could accomplish more by serving than by only observing",
+     "He no longer needed their help",
+     "Timothy asked to stay behind"
+    ],
+    "n": "Brother Ahladis noted that Paul did not expect Timothy to be a carbon copy of himself; he had faith that Jehovah would finish Timothy's training."
+   }
+  },
+  "duped-2612": {
+   "c": "#3e9a5c",
+   "kind": "Morning Worship · M. Stephen Lett",
+   "title": "Young Ones—Don't Be Duped by the Devil",
+   "art": "shield",
+   "act": "bar",
+   "actName": "Raise the bar",
+   "ref": "Psalm 119:9",
+   "text": "How can a young man keep his path clean? By keeping on guard according to your word.",
+   "pts": [
+    "Revelation 12:9 says that Satan “is misleading the entire inhabited earth,” and that includes most young people today. Brother Lett explained that Satan wants to dupe young ones, that is, to fool, trick and deceive them. Psalm 119:9 gives the answer: a young person keeps his path clean “by keeping on guard according to your word.”",
+    "The first lie is that Jehovah's standards are too restrictive. Yet Jehovah allowed Adam and Eve to eat from every tree of the garden except one. Brother Lett likened this to a host who opens a well-stocked kitchen to his guests and asks them to leave just one small drawer alone. That is not restrictive; it is extraordinarily generous. In fact, it was Satan who kept them from the tree of life. Jehovah's laws are like a guardrail on a dangerous highway, not restrictive but protective.",
+    "The second lie is that sin has no consequences. Satan told Eve, “You certainly will not die” (Genesis 3:4), but Jehovah always tells the truth. Like the old cigarette advertisements that never showed the brown teeth or the graveyards, Satan packages sin as harmless. What Jehovah forbids protects us from grief, guilt, debt, sickness and betrayal, for “whatever a person is sowing, this he will also reap” (Galatians 6:7).",
+    "The third lie is that we are entitled to pursue youthful desires. Jehovah could force his creatures to obey; he even made a donkey speak and caused Balaam to bless Israel when he was trying to curse them. But forced love is not true love. Jehovah has given us free will so that we can show him from our heart how much we love him.",
+    "The fourth lie is that serving Jehovah means missing out on all the fun. Eden is the Hebrew word for “pleasure,” so Jehovah is the One who invented pleasure (Genesis 2:8). Sin offers only “temporary enjoyment” (Hebrews 11:25), a corrupted form of the genuine pleasure Jehovah wants to give us forever. So, young ones, believe those who love you and know the truth, and you will be part of the great crowd who survive the great tribulation."
+   ],
+   "talk": [
+    "Which of Satan's four lies do young ones hear most often at school? How could we answer it from the Bible?",
+    "What are some of the many good things Jehovah has given our family to enjoy?"
+   ],
+   "how": "Take turns answering. Each right answer raises your bar 7 cm. Keep on guard, and Satan's lies will not trip you up.",
+   "qs": [
+    {
+     "q": "According to Psalm 119:9, how can a young man keep his path clean?",
+     "a": [
+      "By keeping on guard according to Jehovah's word",
+      "By staying away from all other young people",
+      "By waiting until he is older"
+     ]
+    },
+    {
+     "q": "What does the word “duped” mean?",
+     "a": [
+      "Fooled, tricked or deceived",
+      "Encouraged and supported",
+      "Rewarded"
+     ]
+    },
+    {
+     "q": "From how many trees in the garden were Adam and Eve allowed to eat?",
+     "a": [
+      "Every tree except one",
+      "Only one tree",
+      "About half of the trees"
+     ]
+    },
+    {
+     "q": "In Brother Lett's illustration, what did the host ask his guests to leave alone?",
+     "a": [
+      "One small drawer",
+      "The refrigerator",
+      "The whole pantry"
+     ]
+    },
+    {
+     "q": "According to the Insight book, what did the tree of life represent?",
+     "a": [
+      "God's guarantee of everlasting life",
+      "Fruit with life-giving power of its own",
+      "A test that Satan set up"
+     ]
+    },
+    {
+     "q": "Jehovah's laws are like a guardrail on a dangerous highway. They are…",
+     "a": [
+      "Protective",
+      "Restrictive",
+      "Unnecessary"
+     ]
+    },
+    {
+     "q": "Why does Jehovah not force us to love him?",
+     "a": [
+      "Because forced love is not true love",
+      "Because he cannot control his creatures",
+      "Because obedience does not matter to him"
+     ]
+    },
+    {
+     "q": "What does the Hebrew word “Eden” mean?",
+     "a": [
+      "Pleasure",
+      "Garden",
+      "River"
+     ],
+     "n": "Hebrews 11:25 shows that the enjoyment of sin is only temporary."
     }
    ]
   }

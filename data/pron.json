@@ -411,5 +411,26 @@
   "r": "HUB-ler",
   "s": "approx",
   "say": "hub ler"
+ },
+ {
+  "w": "Lystra",
+  "n": "Lysʹtra",
+  "r": "LISS-truh",
+  "s": "nwt",
+  "say": "liss truh"
+ },
+ {
+  "w": "Balaam",
+  "n": "Baʹlaam",
+  "r": "BAY-lum",
+  "s": "nwt",
+  "say": "bay lum"
+ },
+ {
+  "w": "Ahladis",
+  "n": null,
+  "r": "ah-LAH-dis",
+  "s": "approx",
+  "say": "ah lah diss"
  }
 ]
